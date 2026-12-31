@@ -37,3 +37,8 @@ the model correctly identifies.
 Using an encoding that assigns benign to 1 would make
 the default positive-class recall measure benign cases
 instead of malignant cases.
+
+## Decision 3: Remove the ID column.
+
+**Reason:**
+IDs are observation identifiers, not meaningful biological measurements. Excluding them prevents the model from relying on arbitrary identification patterns.
